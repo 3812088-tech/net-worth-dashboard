@@ -1,114 +1,114 @@
 {
-  "updatedAt": 1795766276508,
-  "updatedAtIso": "2026-11-27T15:57:56+0800",
+  "updatedAt": 1796990152665,
+  "updatedAtIso": "2026-12-11T19:55:52+0800",
   "fx": {
     "pair": "USD/TWD",
-    "rate": 32.93,
+    "rate": 33.043,
     "source": "Yahoo Finance USDTWD=X",
     "name": "USD/TWD"
   },
   "quotes": {
     "006208.TW": {
-      "price": 208.0,
+      "price": 193.7,
       "currency": "TWD",
       "name": "Fubon FTSE TWSE Taiwan 50 ETF",
-      "fetchedAt": 1795766275027
+      "fetchedAt": 1796990150453
     },
     "00662.TW": {
-      "price": 22.64,
+      "price": 21.85,
       "currency": "TWD",
       "name": "Fubon NASDAQ-100 Index ETF",
-      "fetchedAt": 1795766275102
+      "fetchedAt": 1796990150531
     },
     "AAPL": {
-      "price": 355.58,
+      "price": 341.43,
       "currency": "USD",
       "name": "Apple Inc.",
-      "fetchedAt": 1795766275203
+      "fetchedAt": 1796990150626
     },
     "AMZN": {
-      "price": 244.43,
+      "price": 249.89,
       "currency": "USD",
       "name": "Amazon.com, Inc.",
-      "fetchedAt": 1795766275281
+      "fetchedAt": 1796990150676
     },
     "AVGO": {
-      "price": 300.86,
+      "price": 322.66,
       "currency": "USD",
       "name": "Broadcom Inc.",
-      "fetchedAt": 1795766275332
+      "fetchedAt": 1796990150757
     },
     "GOOG": {
-      "price": 270.98,
+      "price": 268.34,
       "currency": "USD",
       "name": "Alphabet Inc.",
-      "fetchedAt": 1795766275490
+      "fetchedAt": 1796990150909
     },
     "GOOGL": {
-      "price": 273.1,
+      "price": 271.98,
       "currency": "USD",
       "name": "Alphabet Inc.",
-      "fetchedAt": 1795766275570
+      "fetchedAt": 1796990150986
     },
     "META": {
-      "price": 609.89,
+      "price": 649.34,
       "currency": "USD",
       "name": "Meta Platforms, Inc.",
-      "fetchedAt": 1795766275677
+      "fetchedAt": 1796990151063
     },
     "MP": {
-      "price": 35.3,
+      "price": 36.29,
       "currency": "USD",
       "name": "MP Materials Corp.",
-      "fetchedAt": 1795766275753
+      "fetchedAt": 1796990151172
     },
     "MSFT": {
-      "price": 489.93,
+      "price": 441.6,
       "currency": "USD",
       "name": "Microsoft Corporation",
-      "fetchedAt": 1795766275799
+      "fetchedAt": 1796990151292
     },
     "MU": {
-      "price": 601.25,
+      "price": 709.77,
       "currency": "USD",
       "name": "Micron Technology, Inc.",
-      "fetchedAt": 1795766275905
+      "fetchedAt": 1796990152062
     },
     "NFLX": {
-      "price": 59.41,
+      "price": 59.99,
       "currency": "USD",
       "name": "Netflix, Inc.",
-      "fetchedAt": 1795766275978
+      "fetchedAt": 1796990152172
     },
     "NVDA": {
-      "price": 149.3,
+      "price": 125.57,
       "currency": "USD",
       "name": "NVIDIA Corporation",
-      "fetchedAt": 1795766276072
+      "fetchedAt": 1796990152249
     },
     "PLTR": {
-      "price": 163.59,
+      "price": 180.87,
       "currency": "USD",
       "name": "Palantir Technologies Inc.",
-      "fetchedAt": 1795766276163
+      "fetchedAt": 1796990152323
     },
     "SE": {
-      "price": 66.88,
+      "price": 69.48,
       "currency": "USD",
       "name": "Sea Limited",
-      "fetchedAt": 1795766276250
+      "fetchedAt": 1796990152398
     },
     "SPCX": {
-      "price": 127.44,
+      "price": 139.22,
       "currency": "USD",
       "name": "Space Exploration Technologies Corp.",
-      "fetchedAt": 1795766276334
+      "fetchedAt": 1796990152477
     },
     "TSLA": {
-      "price": 380.14,
+      "price": 347.87,
       "currency": "USD",
       "name": "Tesla, Inc.",
-      "fetchedAt": 1795766276435
+      "fetchedAt": 1796990152587
     }
   },
   "errors": {
