@@ -1,13 +1,13 @@
 broker,market,symbol,quantity,currency,name
 Firstrade,美股,PLTR,180,USD,Palantir
-Firstrade,美股,SE,163,USD,Sea Ltd
-Firstrade,美股,TSLA,23.26478,USD,Tesla
-Firstrade,美股,SPCX,54.38372,USD,Space Exploration Technologies
-Firstrade,美股,GOOG,13.95076,USD,Alphabet
-Firstrade,美股,META,6.5513,USD,Meta Platforms
-Firstrade,美股,MP,46,USD,MP Materials
-Firstrade,美股,NVDA,8,USD,NVIDIA
-Firstrade,美股,MSFT,3.16934,USD,Microsoft
+Firstrade,美股,SE,97.9737,USD,Sea Ltd
+Firstrade,美股,ANT,48.09484,USD,Anthropic
+Firstrade,美股,TSLA,22.77991,USD,Tesla
+Firstrade,美股,SPCX,56.38694,USD,Space Exploration Technologies
+Firstrade,美股,GOOG,53.90992,USD,Alphabet
+Firstrade,美股,META,6.00661,USD,Meta Platforms
+Firstrade,美股,NVDA,36,USD,NVIDIA
+Firstrade,美股,MU,2.07591,USD,Micron
 Firstrade,其他,CASH-USD,-24249.70,USD,融資借款(2026-10-09 推算)
 國泰證券,美股,AAPL,1.40726,USD,Apple
 國泰證券,美股,AMZN,1.23905,USD,Amazon
@@ -21,9 +21,10 @@ Firstrade,其他,CASH-USD,-24249.70,USD,融資借款(2026-10-09 推算)
 國泰證券,美股,TSLA,1.73278,USD,Tesla
 國泰證券,台股,006208.TW,18,TWD,富邦台50
 國泰證券,台股,00662.TW,130,TWD,富邦NASDAQ-100
-兆豐證券,台股,006208.TW,507,TWD,富邦台50
+兆豐證券,台股,006208.TW,103,TWD,富邦台50
 兆豐證券,台股,006208.TW,2000,TWD,富邦台50（質押）
 兆豐證券,台股,00662.TW,1000,TWD,富邦NASDAQ-100（質押）
+兆豐證券,台股,00631L.TW,7638,TWD,元大台灣50正2
 兆豐證券,美股,AVGO,6,USD,Broadcom
 兆豐證券,美股,GOOG,12,USD,Alphabet
 兆豐證券,美股,META,6,USD,Meta Platforms

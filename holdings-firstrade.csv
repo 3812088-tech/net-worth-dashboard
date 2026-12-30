@@ -1,11 +1,11 @@
 broker,market,symbol,quantity,currency,name
 Firstrade,美股,PLTR,180,USD,Palantir
-Firstrade,美股,SE,163,USD,Sea Ltd
-Firstrade,美股,TSLA,23.26478,USD,Tesla
-Firstrade,美股,SPCX,54.38372,USD,Space Exploration Technologies
-Firstrade,美股,GOOG,13.95076,USD,Alphabet
-Firstrade,美股,META,6.5513,USD,Meta Platforms
-Firstrade,美股,MP,46,USD,MP Materials
-Firstrade,美股,NVDA,8,USD,NVIDIA
-Firstrade,美股,MSFT,3.16934,USD,Microsoft
+Firstrade,美股,SE,97.9737,USD,Sea Ltd
+Firstrade,美股,ANT,48.09484,USD,Anthropic
+Firstrade,美股,TSLA,22.77991,USD,Tesla
+Firstrade,美股,SPCX,56.38694,USD,Space Exploration Technologies
+Firstrade,美股,GOOG,53.90992,USD,Alphabet
+Firstrade,美股,META,6.00661,USD,Meta Platforms
+Firstrade,美股,NVDA,36,USD,NVIDIA
+Firstrade,美股,MU,2.07591,USD,Micron
 Firstrade,其他,CASH-USD,-24249.70,USD,融資借款(2026-10-09 推算)

@@ -14,6 +14,12 @@
       "name": "Fubon FTSE TWSE Taiwan 50 ETF",
       "fetchedAt": 1798269125940
     },
+    "00631L.TW": {
+      "price": 24.69,
+      "currency": "TWD",
+      "name": "Yuanta Daily Taiwan 50 Bull 2X ETF",
+      "fetchedAt": 1798612365701
+    },
     "00662.TW": {
       "price": 23.68,
       "currency": "TWD",
@@ -31,6 +37,12 @@
       "currency": "USD",
       "name": "Amazon.com, Inc.",
       "fetchedAt": 1798269126258
+    },
+    "ANT": {
+      "price": 150.34,
+      "currency": "USD",
+      "name": "Anthropic, PBC Class A Common Stock",
+      "fetchedAt": 1798612365543
     },
     "AVGO": {
       "price": 398.38,
@@ -69,10 +81,10 @@
       "fetchedAt": 1798269127005
     },
     "MU": {
-      "price": 760.19,
+      "price": 712.35,
       "currency": "USD",
       "name": "Micron Technology, Inc.",
-      "fetchedAt": 1798269127106
+      "fetchedAt": 1798612365612
     },
     "NFLX": {
       "price": 65.59,

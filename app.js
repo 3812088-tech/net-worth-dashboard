@@ -1,10 +1,10 @@
 (() => {
   "use strict";
 
-  const STORAGE_KEY = "networth.holdings.v18";
-  const PRICES_KEY = "networth.prices.v18";
-  const FX_KEY = "networth.fx.v18";
-  const DEMO_FLAG_KEY = "networth.isDemo.v18";
+  const STORAGE_KEY = "networth.holdings.v19";
+  const PRICES_KEY = "networth.prices.v19";
+  const FX_KEY = "networth.fx.v19";
+  const DEMO_FLAG_KEY = "networth.isDemo.v19";
 
   const BROKERS = ["Firstrade", "國泰證券", "兆豐證券"];
   const MARKETS = ["台股", "美股", "其他"];
@@ -33,14 +33,14 @@
   // 使用者持股（公開 repo，使用者同意）
   const USER_HOLDINGS = [
     { id: uid(), broker: "Firstrade", market: "美股", symbol: "PLTR", name: "Palantir", quantity: 180, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "SE", name: "Sea Ltd", quantity: 163, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "TSLA", name: "Tesla", quantity: 23.26478, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "SPCX", name: "Space Exploration Technologies", quantity: 54.38372, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "GOOG", name: "Alphabet", quantity: 13.95076, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "META", name: "Meta Platforms", quantity: 6.5513, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "MP", name: "MP Materials", quantity: 46, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "NVDA", name: "NVIDIA", quantity: 8, currency: "USD" },
-    { id: uid(), broker: "Firstrade", market: "美股", symbol: "MSFT", name: "Microsoft", quantity: 3.16934, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "SE", name: "Sea Ltd", quantity: 97.9737, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "ANT", name: "Anthropic", quantity: 48.09484, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "TSLA", name: "Tesla", quantity: 22.77991, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "SPCX", name: "Space Exploration Technologies", quantity: 56.38694, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "GOOG", name: "Alphabet", quantity: 53.90992, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "META", name: "Meta Platforms", quantity: 6.00661, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "NVDA", name: "NVIDIA", quantity: 36, currency: "USD" },
+    { id: uid(), broker: "Firstrade", market: "美股", symbol: "MU", name: "Micron", quantity: 2.07591, currency: "USD" },
     { id: uid(), broker: "Firstrade", market: "其他", symbol: "CASH-USD", name: "融資借款（2026-10-09 推算：帳戶淨值 60,925.04 − 持股市值）", quantity: -24249.70, currency: "USD" },
     { id: uid(), broker: "國泰證券", market: "美股", symbol: "AAPL", name: "Apple", quantity: 1.40726, currency: "USD" },
     { id: uid(), broker: "國泰證券", market: "美股", symbol: "AMZN", name: "Amazon", quantity: 1.23905, currency: "USD" },
@@ -54,9 +54,10 @@
     { id: uid(), broker: "國泰證券", market: "美股", symbol: "TSLA", name: "Tesla", quantity: 1.73278, currency: "USD" },
     { id: uid(), broker: "國泰證券", market: "台股", symbol: "006208.TW", name: "富邦台50", quantity: 18, currency: "TWD" },
     { id: uid(), broker: "國泰證券", market: "台股", symbol: "00662.TW", name: "富邦NASDAQ-100", quantity: 130, currency: "TWD" },
-    { id: uid(), broker: "兆豐證券", market: "台股", symbol: "006208.TW", name: "富邦台50", quantity: 507, currency: "TWD" },
+    { id: uid(), broker: "兆豐證券", market: "台股", symbol: "006208.TW", name: "富邦台50", quantity: 103, currency: "TWD" },
     { id: uid(), broker: "兆豐證券", market: "台股", symbol: "006208.TW", name: "富邦台50（質押）", quantity: 2000, currency: "TWD" },
     { id: uid(), broker: "兆豐證券", market: "台股", symbol: "00662.TW", name: "富邦NASDAQ-100（質押）", quantity: 1000, currency: "TWD" },
+    { id: uid(), broker: "兆豐證券", market: "台股", symbol: "00631L.TW", name: "元大台灣50正2", quantity: 7638, currency: "TWD" },
     { id: uid(), broker: "兆豐證券", market: "美股", symbol: "AVGO", name: "Broadcom", quantity: 6, currency: "USD" },
     { id: uid(), broker: "兆豐證券", market: "美股", symbol: "GOOG", name: "Alphabet", quantity: 12, currency: "USD" },
     { id: uid(), broker: "兆豐證券", market: "美股", symbol: "META", name: "Meta Platforms", quantity: 6, currency: "USD" },
